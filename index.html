@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#390818">
+  <meta name="description"
+    content="A royal wedding invitation for Syed Mursaleen & Anum Mursaleen, lovingly gifted by her brother.">
+  <title>Wedding Invitation Walima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Dancing+Script:wght@400..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true"
+    style="position:absolute;overflow:hidden">
+    <defs>
+      <clipPath id="smoothHeartClip" clipPathUnits="objectBoundingBox">
+        <path
+          d="M .5 .94 C .43 .88 .08 .64 .045 .40 C -.005 .17 .13 .04 .29 .05 C .40 .05 .47 .12 .5 .20 C .53 .12 .60 .05 .71 .05 C .87 .04 1.005 .17 .955 .40 C .92 .64 .57 .88 .5 .94 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+  <div id="petals" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <section class="welcome" id="welcome" aria-label="Open wedding invitation">
+    <div class="welcome-stars" aria-hidden="true">✦ &nbsp; ✧ &nbsp; ✦</div>
+    <p class="eyebrow">A celebration of love</p>
+    <h1 class="welcome-title">Royal Invitation</h1>
+    <div class="envelope-stage">
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter"><span class="tiny">THE WEDDING OF</span><strong>M <i>&</i> A</strong><span
+            class="tiny">JANUARY 2027</span></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div><button id="seal" class="seal" aria-label="Open invitation">M <span>♥</span>
+          A</button>
+      </div>
+    </div><button class="open-caption" id="openIntro">✦ &nbsp; Tap the golden seal to open &nbsp; ✦</button>
+    <p class="welcome-footer">Crafted with love, especially for you</p>
+  </section>
+  <main id="main" class="main" inert>
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <div class="corner top-left">❧</div>
+      <div class="corner top-right">❧</div>
+      <div class="corner bottom-left">❧</div>
+      <div class="corner bottom-right">❧</div>
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Together with their families</p>
+        <p class="hero-intro reveal">The Wedding Celebration of</p>
+        <h2 class="hero-names reveal">Syed Mursaleen <br><em>♥</em> <br> Anum Mursaleen</h2>
+        <p class="hero-line reveal">Two souls, one beautiful forever</p>
+        <div class="ornamental-rule reveal"><span>✦</span></div>
+        <p class="hero-date reveal">5 January · 2027</p><a class="gold-button reveal" href="#surprise">Discover
+          Our Invitation <span>↗</span></a>
+      </div>
+      <div class="scroll-cue">SCROLL TO CELEBRATE <span>↓</span></div>
+    </header>
+    <section class="section scratch-section" id="surprise">
+      <p class="eyebrow reveal">A golden surprise</p>
+      <h2 class="section-heading reveal">You Are Invited</h2>
+      <p class="scratch-instructions reveal">With the blessing of our beloved families, we invite you to join us as we
+        begin a beautiful new chapter of our lives together.</p>
+      <div class="scratch-shell reveal">
+        <div class="scratch-heart" id="scratchHeart">
+          <div class="scratch-message"><span class="scratch-kicker">SAVE THE
+              DATE</span><strong>5</strong><small>JANUARY 2027</small></div><canvas id="scratchCanvas"
+            aria-label="Scratch away the golden covering to reveal a blessing"></canvas>
+        </div>
+        <p id="scratchStatus" class="scratch-status" aria-live="polite">✦ Scratch the heart to reveal your surprise ✦
+        </p><button type="button" id="scratchReveal" class="scratch-reveal">Reveal my surprise</button>
+      </div>
+    </section>
+
+
+    <section class="section couple-section" id="couple" aria-labelledby="couple-heading">
+      <div class="container">
+        <p class="eyebrow reveal">The Couple</p>
+        <h2 class="section-heading reveal" id="couple-heading">Two Hearts, One Journey</h2>
+        <div class="mini-ornament reveal" aria-hidden="true">✦</div>
+        <div class="couple-grid">
+          <article class="person-card reveal">
+            <div class="person-image">
+              <img src="assets/images/groom_f.jpg" alt="Fahad, the groom" loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+              <span class="image-fallback" aria-hidden="true">M</span>
+            </div>
+            <p class="person-role">The Groom</p>
+            <h3>Syed Mursaleen</h3>
+            <p class="eyebrow reveal">Son of Mr. & Mrs. Syed Zahid Hussain </p>
+          </article>
+          <div class="heart-divider reveal" aria-hidden="true">♥</div>
+          <article class="person-card reveal">
+            <div class="person-image">
+              <img src="assets/images/bride_h.png" alt="" loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+              <span class="image-fallback" aria-hidden="true">H</span>
+            </div>
+            <p class="person-role">The Bride</p>
+            <h3>Anum Mursaleen</h3>
+            <p class="eyebrow reveal">Daughter of Mr. & Mrs. Muhammad Liaquat </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story-section" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <p class="eyebrow reveal">Our Journey</p>
+        <h2 class="section-heading reveal" id="story-heading">A Little Story</h2>
+        <div class="mini-ornament reveal" aria-hidden="true">✦</div>
+        <div class="story-content">
+          <div class="story-image reveal">
+            <img src="assets/images/story.jpg" alt="" loading="lazy"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            <span class="story-image-fallback" aria-hidden="true">❦</span>
+          </div>
+          <div class="story-text reveal">
+            <span class="story-year">2027</span>
+            <h3>And So Our Story Begins</h3>
+            <p>Every love story is beautiful, but ours is our favorite. We are grateful for the love, prayers and
+              blessings of our families and friends as we begin this wonderful journey together.</p>
+            <p>We cannot wait to celebrate this special moment with the people who mean the most to us.</p>
+            <div class="story-signature">Anum Mursaleen <br> ♥ <br>Syed Mursaleen</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ceremony" id="celebrations">
+      <p class="eyebrow reveal">You're warmly invited</p>
+      <h2 class="section-heading reveal">The Celebrations</h2>
+      <div class="mini-ornament reveal">✦</div>
+
+      <article class="event-card reveal">
+        <div class="event-inner"><span class="event-index">01 / THE BEGINNING</span>
+          <div class="event-symbol">❀</div>
+          <h3>Walima</h3>
+          <p class="event-caption">The day of love, blessing and togetherness</p>
+          <div class="event-divider">✧</div>
+          <p class="event-day">tuesday · 5 January 2027</p>
+          <p class="event-time">2:00 PM onwards</p>
+          <h4>AL-Hussain Marquee</h4>
+          <p class="event-address">Near Zaiqa Restaurant & BBQ, Ropairi Stop, Jalalpur Road, Kotla</p><a target="_blank"
+            rel="noopener noreferrer" href="https://maps.app.goo.gl/kzR1vxinGuZ67qgt6?g_st=iw">View
+            Directions =></a>
+        </div>
+      </article>
+
+    </section>
+
+
+
+    <section class="section countdown-section">
+      <p class="eyebrow reveal">Counting every beautiful moment</p>
+      <h2 class="section-heading reveal">Until Forever Begins</h2>
+      <div class="countdown reveal" aria-label="Countdown to the wedding">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+    <section class="section finale">
+      <div class="finale-frame reveal">
+        <div class="finale-flower">❦</div>
+        <p class="eyebrow">Our greatest blessing</p>
+        <h2>Your Presence,<br>Our Happiness</h2>
+        <p>We would be honored to celebrate this special moment with you. Your prayers and blessings will make it even
+          more memorable.</p>
+        <p class="finale-names">Anum Mursaleen <br><span>♥</span><br> Syed Mursaleen</p>
+      </div>
+    </section>
+    <footer>MADE WITH ♥ FOR ANUM MURSALEEN & SYED MURSALEEN<span>✦</span>JANUARY 2027</footer>
+  </main>
+  <button class="sound-toggle" id="soundToggle" aria-label="Toggle celebration sound"
+    title="Toggle celebration sound">♫</button>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
